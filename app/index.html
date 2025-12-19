@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ua">
+<head>
+  <meta charset="UTF-8">
+  <title>New Year Gift</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark" data-lang="UA">
+
+  <div id="snow-container"></div>
+
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  
+  <div class="controls">
+    <button id="themeToggle" class="btn theme-btn">🌙</button>
+    <div class="lang-wrapper">
+      <button id="langToggle" class="btn lang-btn">UA</button>
+      <div class="lang-dropdown">
+        <button data-lang="UA">UA</button>
+        <button data-lang="RU">RU</button>
+        <button data-lang="MEOW">🐱</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-container">
+    
+    <div id="view-start" class="view active">
+      <button id="btnStart" class="mega-button">
+        <span class="glow-effect"></span>
+        <div class="content-wrapper">
+          <span class="emoji-icon">🎁</span>
+          <span class="shimmer-text" data-i18n="title">З новим роком</span>
+          <span class="small-text" data-i18n="text">Тиць</span>
+        </div>
+      </button>
+    </div>
+
+    <div id="view-hub" class="view hidden">
+      <div class="carousel">
+        <div class="panel left" id="panel-memes">
+          <div class="panel-content glass-panel">
+           <a href="memes.html" class="action-btn" data-i18n="btnMemes">Мемс</a>
+          </div>
+        </div>
+        <div class="panel center" id="panel-dance">
+          <div class="panel-content glass-panel">
+            <button class="action-btn" data-target="dance" data-i18n="btnDance">Денс</button>
+          </div>
+        </div>
+        <div class="panel right" id="panel-surprise">
+          <div class="panel-content glass-panel">
+            <button class="action-btn" data-target="surprise" data-i18n="btnSurprise">Сюрпрайз</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
